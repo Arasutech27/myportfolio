@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: portfolio
-        image: DOCKERHUB_USER/portfolio:latest
+        image: arasu27/portfolio:latest
         ports:
         - containerPort: 80
 ---
