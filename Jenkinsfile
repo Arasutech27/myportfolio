@@ -1,8 +1,8 @@
 pipeline {
   agent any
   environment {
-    IMAGE = "DOCKERHUB_USERNAME/portfolio"
-    K8S_HOST = "SERVER2_IP"
+    IMAGE = "arasu27/portfolio"
+    K8S_HOST = "172.31.29.173"
   }
   stages {
     stage('Checkout') {
