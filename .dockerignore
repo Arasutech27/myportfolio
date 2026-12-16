@@ -1,7 +1,0 @@
-
-.git
-.gitignore
-README.md
-Jenkinsfile
-docker-compose.yml
-*.log
